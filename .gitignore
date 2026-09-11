@@ -1,0 +1,25 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Temporarios do Office
+~$*.docx
+~$*.xlsx
+
+# Editores
+.vscode/
+.idea/
+
+# Pasta criada por engano pelo GitHub Desktop (pode apagar)
+Projeto I/

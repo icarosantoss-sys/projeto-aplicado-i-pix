@@ -1,0 +1,11 @@
+CHECAGEM DE CONSISTENCIA DOS DADOS
+========================================
+natureza_qtd     soma das participacoes entre 98 e 102%: True (min 100, max 100)
+chaves_tipo      soma das participacoes entre 98 e 102%: True (min 99, max 101)
+iniciacao        soma das participacoes entre 98 e 102%: True (min 100, max 100)
+genero_qtd       soma das participacoes entre 98 e 102%: True (min 100, max 100)
+genero_valor     soma das participacoes entre 98 e 102%: True (min 100, max 100)
+
+Variacao 2025 da quantidade calculada: 25.9%  (relatorio: 25,7%)
+Variacao 2025 do valor calculada:      33.8%  (relatorio: 33,8%)
+Total de chaves em 2025 calculado:     920.1 mi  (relatorio: mais de 920 mi)

@@ -1,0 +1,77 @@
+# Projeto Aplicado I - Sistema Financeiro de Pagamentos: Pix
+
+Análise da evolução do Pix entre 2020 e 2025 a partir dos dados públicos do
+Banco Central do Brasil.
+
+- **Curso:** Tecnologia em Banco de Dados (EaD Mackenzie)
+- **Componente:** Projeto I
+- **Tema:** Sistema Financeiro de Pagamentos - Pix
+- **Organização analisada:** Banco Central do Brasil (regulador e operador do arranjo Pix)
+- **Repositório:** https://github.com/icarosantoss-sys/projeto-aplicado-i-pix
+- **Integrantes:** Icaro R. N. Santos, Erika Duarte Araujo, Catherine G. Ferreira, Cristian Gama Bueno
+- **Professor(a):** Fábio Lopes e Ismar Silveira
+
+## Objetivo
+
+Descrever, com dados oficiais, como evoluíram o volume, o perfil de uso e a
+distribuição das transações Pix entre participantes, e o que isso indica sobre
+inclusão financeira e concorrência no mercado de pagamentos de varejo.
+
+## Fonte dos dados
+
+Fonte primária: Banco Central do Brasil. Relatório de Gestão do Pix 2023-2025.
+Brasília: BCB, 2026.
+
+As mesmas séries estão disponíveis em formato aberto em:
+
+- Pix em números: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas
+- Dados abertos (conjunto pix): https://dadosabertos.bcb.gov.br/dataset/pix
+
+Os valores em `dados/brutos/` foram transcritos dos gráficos e quadros do
+relatório. O gráfico de origem de cada série está indicado em comentário dentro
+de `src/01_preparacao_dados.py`. Detalhes de cada campo em
+`dados/DICIONARIO_DE_DADOS.md`.
+
+## Estrutura do repositório
+
+- `README.md` - esta apresentação
+- `requirements.txt` - dependências e versões
+- `dados/brutos/` - séries transcritas da fonte oficial (CSV)
+- `dados/processados/` - bases consolidadas e relatórios gerados
+- `dados/DICIONARIO_DE_DADOS.md` - metadados completos
+- `src/01_preparacao_dados.py` - organiza as séries e checa a consistência
+- `src/02_analise_exploratoria.py` - calcula indicadores e gera as figuras
+- `figuras/` - gráficos da análise (PNG)
+- `docs/` - documento do projeto e folha de rosto
+
+## Como executar a análise
+
+Pré-requisito: Python 3.11 ou superior.
+
+```
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+
+python src\01_preparacao_dados.py
+python src\02_analise_exploratoria.py
+```
+
+## Principais achados
+
+1. O Pix passou de 0,2 bilhão de transações em 2020 para cerca de 79,8 bilhões
+   em 2025; o valor movimentado foi de R$ 151 bilhões para cerca de R$ 35,3
+   trilhões. A variação anual, porém, vem caindo.
+2. As transações de pessoas para empresas subiram de 6% para 43% da quantidade
+   entre 2020 e 2025; as transações entre pessoas caíram de 85% para 44%.
+3. As transações são majoritariamente de baixo valor. Em 2025 a mediana P2P foi
+   de R$ 50 e a média de R$ 273.
+4. O uso é amplo entre faixas de renda, idade e gênero. Na faixa de até um
+   salário mínimo, subiu de 37% (2021) para 71% (2025).
+5. As instituições de pagamento passaram de 25,5% para cerca de 50% da
+   quantidade de transações; o IHH permaneceu abaixo de 10%.
+
+## Licença
+
+Trabalho acadêmico. Dados de domínio público do Banco Central do Brasil,
+reproduzidos com citação da fonte.
