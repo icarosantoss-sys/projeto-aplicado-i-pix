@@ -15,7 +15,7 @@ Convencao de unidades: `_bi` = bilhoes, `_mi` = milhoes, `_mil` = milhares,
 
 ---
 
-## dados/brutos
+## Dados/brutos
 
 ### pix_transacoes_ano.csv  (Graficos 2.1.1 e 2.1.2)
 | campo | tipo | unidade | descricao |
@@ -148,7 +148,7 @@ Colunas: ano, chave_pix, insercao_manual, qr_dinamico, qr_estatico, outros
 
 ---
 
-## dados/processados  (gerados pelos scripts)
+## Dados/processados  (gerados pelos scripts)
 
 ### base_indicadores_anuais.csv
 Base consolidada por ano, unindo transacoes, chaves, usuarios, participantes,

@@ -7,9 +7,9 @@ Le os conjuntos gravados por 01_preparacao_dados.py, calcula indicadores
 descritivos e gera as figuras usadas no documento do projeto.
 
 Saidas:
-    figuras/*.png
-    dados/processados/relatorio_analise_exploratoria.txt
-    dados/processados/indicadores_calculados.csv
+    Graficos/*.png
+    Dados/processados/relatorio_analise_exploratoria.txt
+    Dados/processados/indicadores_calculados.csv
 """
 
 from pathlib import Path
@@ -43,9 +43,9 @@ def acentuar(texto: str) -> str:
     return _PADRAO.sub(lambda m: ACENTOS[m.group(0)], texto)
 
 RAIZ = Path(__file__).resolve().parents[1]
-DIR_BRUTOS = RAIZ / "dados" / "brutos"
-DIR_PROC = RAIZ / "dados" / "processados"
-DIR_FIG = RAIZ / "figuras"
+DIR_BRUTOS = RAIZ / "Dados" / "brutos"
+DIR_PROC = RAIZ / "Dados" / "processados"
+DIR_FIG = RAIZ / "Graficos"
 DIR_FIG.mkdir(parents=True, exist_ok=True)
 
 VERDE = "#2A9D8F"

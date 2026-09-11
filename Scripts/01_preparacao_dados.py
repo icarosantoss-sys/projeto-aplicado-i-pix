@@ -9,17 +9,17 @@ Abertos (https://dadosabertos.bcb.gov.br/dataset/pix). Cada bloco de dados
 tem o grafico ou a tabela de origem indicado em comentario.
 
 Saidas:
-    dados/brutos/*.csv          series transcritas da fonte oficial
-    dados/processados/base_indicadores_anuais.csv
-    dados/processados/checagem_consistencia.txt
+    Dados/brutos/*.csv          series transcritas da fonte oficial
+    Dados/processados/base_indicadores_anuais.csv
+    Dados/processados/checagem_consistencia.txt
 """
 
 from pathlib import Path
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parents[1]
-DIR_BRUTOS = RAIZ / "dados" / "brutos"
-DIR_PROC = RAIZ / "dados" / "processados"
+DIR_BRUTOS = RAIZ / "Dados" / "brutos"
+DIR_PROC = RAIZ / "Dados" / "processados"
 DIR_BRUTOS.mkdir(parents=True, exist_ok=True)
 DIR_PROC.mkdir(parents=True, exist_ok=True)
 

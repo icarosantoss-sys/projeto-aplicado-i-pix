@@ -27,22 +27,22 @@ As mesmas séries estão disponíveis em formato aberto em:
 - Pix em números: https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas
 - Dados abertos (conjunto pix): https://dadosabertos.bcb.gov.br/dataset/pix
 
-Os valores em `dados/brutos/` foram transcritos dos gráficos e quadros do
+Os valores em `Dados/brutos/` foram transcritos dos gráficos e quadros do
 relatório. O gráfico de origem de cada série está indicado em comentário dentro
-de `src/01_preparacao_dados.py`. Detalhes de cada campo em
-`dados/DICIONARIO_DE_DADOS.md`.
+de `Scripts/01_preparacao_dados.py`. Detalhes de cada campo em
+`Dados/DICIONARIO_DE_DADOS.md`.
 
 ## Estrutura do repositório
 
 - `README.md` - esta apresentação
 - `requirements.txt` - dependências e versões
-- `dados/brutos/` - séries transcritas da fonte oficial (CSV)
-- `dados/processados/` - bases consolidadas e relatórios gerados
-- `dados/DICIONARIO_DE_DADOS.md` - metadados completos
-- `src/01_preparacao_dados.py` - organiza as séries e checa a consistência
-- `src/02_analise_exploratoria.py` - calcula indicadores e gera as figuras
-- `figuras/` - gráficos da análise (PNG)
-- `docs/` - documento do projeto e folha de rosto
+- `Dados/brutos/` - séries transcritas da fonte oficial (CSV)
+- `Dados/processados/` - bases consolidadas e relatórios gerados
+- `Dados/DICIONARIO_DE_DADOS.md` - metadados completos
+- `Scripts/01_preparacao_dados.py` - organiza as séries e checa a consistência
+- `Scripts/02_analise_exploratoria.py` - calcula indicadores e gera as figuras
+- `Graficos/` - gráficos da análise (PNG)
+- `Projeto I - Final/` - documento do projeto e folha de rosto
 
 ## Como executar a análise
 
@@ -53,8 +53,8 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 
-python src\01_preparacao_dados.py
-python src\02_analise_exploratoria.py
+python Scripts\01_preparacao_dados.py
+python Scripts\02_analise_exploratoria.py
 ```
 
 ## Principais achados
