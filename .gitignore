@@ -26,3 +26,6 @@ Projeto I/
 
 # No GitHub mantemos apenas o PDF final, o .docx fica so localmente
 Projeto I - Final/*.docx
+
+# Folha de rosto separada nao entra no repositorio (ja esta dentro do PDF principal)
+Projeto I - Final/Folha_de_Rosto.pdf
