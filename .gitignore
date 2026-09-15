@@ -23,3 +23,6 @@ desktop.ini
 
 # Pasta criada por engano pelo GitHub Desktop (pode apagar)
 Projeto I/
+
+# No GitHub mantemos apenas o PDF final, o .docx fica so localmente
+Projeto I - Final/*.docx
