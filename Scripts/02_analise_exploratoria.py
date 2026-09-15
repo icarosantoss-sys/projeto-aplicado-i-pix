@@ -14,7 +14,9 @@ Saidas:
 
 from pathlib import Path
 import re
+import numpy as np
 import pandas as pd
+from scipy import stats
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -451,6 +453,48 @@ def produtos_recentes():
     salvar_fig(fig, "10_produtos_recentes.png")
 
 
+def chave_aleatoria_e_comercio():
+    tipo = ler("pix_chaves_por_tipo.csv")
+    nat = ler("pix_natureza_quantidade.csv")
+    nat["b2b_p2b"] = nat["B2B"] + nat["P2B"]
+
+    aleatoria = tipo["aleatoria"].to_numpy(dtype=float)
+    b2b_p2b = nat["b2b_p2b"].to_numpy(dtype=float)
+
+    r_nivel, p_nivel = stats.pearsonr(aleatoria, b2b_p2b)
+    r_delta, p_delta = stats.pearsonr(np.diff(aleatoria), np.diff(b2b_p2b))
+
+    log("9. CHAVE ALEATORIA E EXPANSAO DO PIX COMERCIAL")
+    log("-" * 60)
+    log("Participacao da chave aleatoria e da soma B2B+P2B na quantidade, por ano:")
+    tabela = pd.DataFrame({"ano": nat["ano"], "aleatoria_pct": aleatoria,
+                           "b2b_mais_p2b_pct": b2b_p2b})
+    log(tabela.to_string(index=False))
+    log("")
+    log(f"Correlacao de Pearson entre os niveis das duas series: "
+        f"r = {r_nivel:.2f} (p = {p_nivel:.3f}).")
+    log(f"Correlacao de Pearson entre as variacoes anuais das duas series: "
+        f"r = {r_delta:.2f} (p = {p_delta:.3f}).")
+    log("A correlacao em nivel e forte, mas cai e deixa de ser significativa "
+        "quando se analisam as variacoes ano a ano, o que sugere que o "
+        "resultado em nivel reflete sobretudo a tendencia de crescimento "
+        "conjunta das duas series, e nao necessariamente uma relacao direta "
+        "entre elas.")
+    log("")
+
+    fig, ax = plt.subplots()
+    ax.scatter(aleatoria, b2b_p2b, color=VERDE, s=60, zorder=3)
+    for x, y, ano in zip(aleatoria, b2b_p2b, nat["ano"]):
+        ax.annotate(str(ano), (x, y), textcoords="offset points",
+                    xytext=(6, 4), fontsize=9)
+    ax.set_xlabel("Participacao da chave aleatoria (%)")
+    ax.set_ylabel("Participacao B2B + P2B na quantidade (%)")
+    ax.set_title("Pix: chave aleatoria e transacoes com empresas")
+    salvar_fig(fig, "11_chave_aleatoria_comercio.png")
+
+    return r_nivel, p_nivel, r_delta, p_delta
+
+
 # ======================================================================
 def main():
     log("=" * 60)
@@ -468,8 +512,9 @@ def main():
     formas_de_iniciacao()
     concorrencia()
     produtos_recentes()
+    chave_aleatoria_e_comercio()
 
-    log("9. SINTESE DOS ACHADOS")
+    log("10. SINTESE DOS ACHADOS")
     log("-" * 60)
     log("a) O Pix cresce em ritmo elevado em quantidade e valor, com "
         "desaceleracao relativa esperada a medida que se aproxima da "

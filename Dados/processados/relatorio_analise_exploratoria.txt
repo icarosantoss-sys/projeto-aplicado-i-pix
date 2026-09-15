@@ -170,7 +170,22 @@ A iniciacao de pagamento via Open Finance saltou de 7.39 mi para 64.53 mi de tra
 O Pix Automatico saiu de 0.2 mil para 599 mil transacoes entre junho e dezembro de 2025.
 Transacoes com entes publicos somaram 283 milhoes em 2025 (+44% frente a 2024).
 
-9. SINTESE DOS ACHADOS
+9. CHAVE ALEATORIA E EXPANSAO DO PIX COMERCIAL
+------------------------------------------------------------
+Participacao da chave aleatoria e da soma B2B+P2B na quantidade, por ano:
+ ano  aleatoria_pct  b2b_mais_p2b_pct
+2020           26.0               8.0
+2021           36.0              17.0
+2022           42.0              24.0
+2023           46.0              35.0
+2024           48.0              42.0
+2025           50.0              47.0
+
+Correlacao de Pearson entre os niveis das duas series: r = 0.96 (p = 0.002).
+Correlacao de Pearson entre as variacoes anuais das duas series: r = 0.42 (p = 0.482).
+A correlacao em nivel e forte, mas cai e deixa de ser significativa quando se analisam as variacoes ano a ano, o que sugere que o resultado em nivel reflete sobretudo a tendencia de crescimento conjunta das duas series, e nao necessariamente uma relacao direta entre elas.
+
+10. SINTESE DOS ACHADOS
 ------------------------------------------------------------
 a) O Pix cresce em ritmo elevado em quantidade e valor, com desaceleracao relativa esperada a medida que se aproxima da universalizacao entre adultos.
 b) O uso migrou de transferencias entre pessoas para pagamentos ao varejo: P2B ja responde por 43% da quantidade em 2025.

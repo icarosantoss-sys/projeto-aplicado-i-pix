@@ -165,4 +165,15 @@ variacoes calculadas com as informadas no relatorio.
 
 ### relatorio_analise_exploratoria.txt
 Relatorio textual completo da analise exploratoria, com todas as tabelas e
-comentarios impressos pelo script.
+comentarios impressos pelo script, incluindo o teste de correlacao da
+secao 9 (chave aleatoria x transacoes comerciais).
+
+---
+
+## Graficos/11_chave_aleatoria_comercio.png
+Grafico de dispersao com a participacao da chave aleatoria (eixo x) e a
+soma das participacoes B2B e P2B na quantidade de transacoes (eixo y),
+por ano. Gerado a partir de pix_chaves_por_tipo.csv e
+pix_natureza_quantidade.csv. O calculo da correlacao de Pearson (em
+nivel e das variacoes anuais) usa a biblioteca scipy e esta registrado
+em relatorio_analise_exploratoria.txt.
