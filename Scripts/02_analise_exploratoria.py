@@ -421,8 +421,9 @@ def produtos_recentes():
     log("Series mensais de 2025 (Pix Automatico e Pix por aproximacao):")
     log(mensal.to_string(index=False))
     log("")
+    var_agendado = (ano["agendado_qtd_mi"].iloc[-1] / ano["agendado_qtd_mi"].iloc[-2] - 1) * 100
     log(f"O Pix Agendado alcancou {ano['agendado_qtd_mi'].iloc[-1]:.0f} milhoes de "
-        f"transacoes em 2025 (+56% frente a 2024).")
+        f"transacoes em 2025 (+{var_agendado:.0f}% frente a 2024).")
     log(f"A iniciacao de pagamento via Open Finance saltou de "
         f"{ano['iniciacao_pagto_qtd_mi'].iloc[-2]:.2f} mi para "
         f"{ano['iniciacao_pagto_qtd_mi'].iloc[-1]:.2f} mi de transacoes em 2025.")
@@ -523,7 +524,7 @@ def main():
         "varejo: P2B ja responde por 43% da quantidade em 2025.")
     log("c) As transacoes sao majoritariamente de baixo valor; a diferenca "
         "entre media e mediana confirma forte assimetria.")
-    log("d) A adocao e ampla entre faixas de renda, idade, regioes e genero, "
+    log("d) A adocao e ampla entre faixas de renda, idade e genero, "
         "o que sustenta a leitura do Pix como vetor de inclusao financeira.")
     log("e) O mercado se desconcentrou: instituicoes de pagamento assumiram "
         "metade da quantidade de transacoes, com IHH em faixa baixa.")

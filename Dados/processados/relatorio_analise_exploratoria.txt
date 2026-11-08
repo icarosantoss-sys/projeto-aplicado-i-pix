@@ -165,7 +165,7 @@ Series mensais de 2025 (Pix Automatico e Pix por aproximacao):
 2025-11               282.3                    26.6                    1073                1.22                    47.70
 2025-12               599.1                   133.2                    1050                1.30                    57.60
 
-O Pix Agendado alcancou 204 milhoes de transacoes em 2025 (+56% frente a 2024).
+O Pix Agendado alcancou 204 milhoes de transacoes em 2025 (+57% frente a 2024).
 A iniciacao de pagamento via Open Finance saltou de 7.39 mi para 64.53 mi de transacoes em 2025.
 O Pix Automatico saiu de 0.2 mil para 599 mil transacoes entre junho e dezembro de 2025.
 Transacoes com entes publicos somaram 283 milhoes em 2025 (+44% frente a 2024).
@@ -190,7 +190,7 @@ A correlacao em nivel e forte, mas cai e deixa de ser significativa quando se an
 a) O Pix cresce em ritmo elevado em quantidade e valor, com desaceleracao relativa esperada a medida que se aproxima da universalizacao entre adultos.
 b) O uso migrou de transferencias entre pessoas para pagamentos ao varejo: P2B ja responde por 43% da quantidade em 2025.
 c) As transacoes sao majoritariamente de baixo valor; a diferenca entre media e mediana confirma forte assimetria.
-d) A adocao e ampla entre faixas de renda, idade, regioes e genero, o que sustenta a leitura do Pix como vetor de inclusao financeira.
+d) A adocao e ampla entre faixas de renda, idade e genero, o que sustenta a leitura do Pix como vetor de inclusao financeira.
 e) O mercado se desconcentrou: instituicoes de pagamento assumiram metade da quantidade de transacoes, com IHH em faixa baixa.
 f) Novos produtos (Pix Automatico, por aproximacao, iniciacao via Open Finance) ainda tem escala pequena, mas curva de adocao acelerada em 2025.
 

@@ -91,6 +91,36 @@ com narrativa própria, disponível em
 - **Rastreabilidade:** todos os números citados nos slides estão em
   `Dados/processados/relatorio_storytelling.txt`, gerado pelo script 03.
 
+## Fontes e referências
+
+Fontes dos dados (todas as séries do projeto):
+
+- BANCO CENTRAL DO BRASIL. Relatório de Gestão do Pix: 2023-2025. Brasília, DF:
+  BCB, 2026. https://www.bcb.gov.br/estabilidadefinanceira/pix
+- BANCO CENTRAL DO BRASIL. Pix em números: estatísticas.
+  https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas
+- BANCO CENTRAL DO BRASIL. Dados abertos: conjunto de dados do Pix.
+  https://dadosabertos.bcb.gov.br/dataset/pix
+
+A correspondência entre cada arquivo de `Dados/brutos/` e o gráfico de origem
+no relatório está nos comentários de `Scripts/01_preparacao_dados.py` e nas
+legendas das figuras do documento.
+
+Referências usadas na Etapa 3 (data storytelling):
+
+- DYKES, B. Data storytelling: the essential data science skill everyone
+  needs. Forbes, 31 mar. 2016.
+  https://www.forbes.com/sites/brentdykes/2016/03/31/data-storytelling-the-essential-data-science-skill-everyone-needs/
+- DYKES, B. Effective data storytelling: how to drive change with data,
+  narrative and visuals. Hoboken: Wiley, 2019.
+- KNAFLIC, C. N. Storytelling com dados: um guia sobre visualização de dados
+  para profissionais de negócios. Rio de Janeiro: Alta Books, 2019.
+- TUFTE, E. R. The visual display of quantitative information. 2. ed.
+  Cheshire: Graphics Press, 2001.
+
+A lista completa de referências do projeto está ao final do documento em
+`Projeto I - Final/Projeto_Aplicado_I_PIX.pdf`.
+
 ## Licença
 
 Trabalho acadêmico. Dados de domínio público do Banco Central do Brasil,
