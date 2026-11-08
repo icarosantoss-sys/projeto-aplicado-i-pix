@@ -41,8 +41,10 @@ de `Scripts/01_preparacao_dados.py`. Detalhes de cada campo em
 - `Dados/DICIONARIO_DE_DADOS.md` - metadados completos
 - `Scripts/01_preparacao_dados.py` - organiza as séries e checa a consistência
 - `Scripts/02_analise_exploratoria.py` - calcula indicadores e gera as figuras
-- `Graficos/` - gráficos da análise (PNG)
-- `Projeto I - Final/` - documento do projeto e folha de rosto
+- `Scripts/03_data_storytelling.py` - gera os gráficos da apresentação (Etapa 3)
+- `Graficos/` - gráficos da análise exploratória (PNG)
+- `Graficos/storytelling/` - gráficos redesenhados para a apresentação
+- `Projeto I - Final/` - documento do projeto e apresentação de data storytelling (PDF)
 
 ## Como executar a análise
 
@@ -55,6 +57,7 @@ pip install -r requirements.txt
 
 python Scripts\01_preparacao_dados.py
 python Scripts\02_analise_exploratoria.py
+python Scripts\03_data_storytelling.py
 ```
 
 ## Principais achados
@@ -70,6 +73,23 @@ python Scripts\02_analise_exploratoria.py
    salário mínimo, subiu de 37% (2021) para 71% (2025).
 5. As instituições de pagamento passaram de 25,5% para cerca de 50% da
    quantidade de transações; o IHH permaneceu abaixo de 10%.
+
+## Etapa 3 - Data storytelling
+
+Os achados da análise exploratória foram reorganizados em uma apresentação
+com narrativa própria, disponível em
+`Projeto I - Final/Apresentacao_Data_Storytelling.pdf`.
+
+- **Ideia central:** em cinco anos, o Pix deixou de ser uma ferramenta de
+  transferência entre pessoas e se tornou a infraestrutura de pagamentos do
+  varejo brasileiro, inclusiva e competitiva; a próxima fase depende do
+  comércio e dos novos produtos.
+- **Estrutura:** cenário, pergunta, cinco revelações (uso no comércio, QR Code
+  dinâmico, baixo valor, inclusão e concorrência), síntese e próximos passos.
+- **Gráficos:** um gráfico por mensagem, cor de destaque apenas no dado que
+  sustenta a conclusão, rótulos diretos e títulos afirmativos.
+- **Rastreabilidade:** todos os números citados nos slides estão em
+  `Dados/processados/relatorio_storytelling.txt`, gerado pelo script 03.
 
 ## Licença
 

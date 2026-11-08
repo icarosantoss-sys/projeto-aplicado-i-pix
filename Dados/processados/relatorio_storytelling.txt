@@ -1,0 +1,46 @@
+RELATORIO DE APOIO AO DATA STORYTELLING - ETAPA 3
+Numeros usados nos titulos e destaques da apresentacao.
+============================================================
+
+1. CRESCIMENTO
+   Quantidade 2025: 79,8 bilhoes
+   Valor 2025: R$ 35,3 trilhoes
+   Multiplicador 2021-2025: 8,5 vezes
+   Taxa composta anual 2021-2025: 70,7%
+   Variacao 2022: 155%
+   Variacao 2023: 74%
+   Variacao 2024: 52%
+   Variacao 2025: 26%
+
+2. PERFIL DE USO (participacao na quantidade)
+   P2P: 85% -> 44%
+   P2B: 6% -> 43% (+37 p.p.)
+
+3. VALOR TIPICO (2025)
+   Mediana P2P: R$ 50 | media P2P: R$ 273
+   Mediana P2B: R$ 25
+   P2P ate R$ 59,99: 59% | P2P de R$ 200 ou mais: 21%
+
+4. FORMA DE INICIACAO
+   QR Code dinamico: 5% -> 40%
+   Chave Pix: 76% -> 40%
+
+5. INCLUSAO
+   Usuarios PF: 34 mi -> 148 mi
+   Renda ate_1_sm: 37% -> 71% (+34 p.p.)
+   Renda de_1_a_2_sm: 53% -> 81% (+28 p.p.)
+   Renda de_2_a_5_sm: 65% -> 87% (+22 p.p.)
+   Renda de_5_a_10_sm: 73% -> 89% (+16 p.p.)
+   Renda acima_10_sm: 74% -> 86% (+12 p.p.)
+   Mais de 60 anos: 9% -> 56%
+
+6. CONCORRENCIA (participacao na quantidade, otica do pagador)
+   Instituicao de pagamento: 25,5% -> 49,8%
+   Banco multiplo e CEF: 55,8% -> 44,3%
+   Participantes ativos: 742 -> 926
+
+7. NOVOS PRODUTOS
+   Pix Automatico: 0,2 mil (jun) -> 599,1 mil (dez) transacoes/mes
+   Iniciacao de pagamento: 7,4 mi -> 64,5 mi
+   Pix Agendado 2025: 204 mi (+57%)
+

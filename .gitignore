@@ -24,8 +24,9 @@ desktop.ini
 # Pasta criada por engano pelo GitHub Desktop (pode apagar)
 Projeto I/
 
-# No GitHub mantemos apenas o PDF final, o .docx fica so localmente
+# No GitHub mantemos apenas os PDFs finais; .docx e .pptx ficam so localmente
 Projeto I - Final/*.docx
+Projeto I - Final/*.pptx
 
 # Folha de rosto separada nao entra no repositorio (ja esta dentro do PDF principal)
 Projeto I - Final/Folha_de_Rosto.pdf
