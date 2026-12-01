@@ -41,10 +41,10 @@ de `Scripts/01_preparacao_dados.py`. Detalhes de cada campo em
 - `Dados/DICIONARIO_DE_DADOS.md` - metadados completos
 - `Scripts/01_preparacao_dados.py` - organiza as séries e checa a consistência
 - `Scripts/02_analise_exploratoria.py` - calcula indicadores e gera as figuras
-- `Scripts/03_data_storytelling.py` - gera os gráficos da apresentação (Etapa 3)
+- `Scripts/03_data_storytelling.py` - gera os gráficos da apresentação (Etapa 3) e o diagrama do pipeline (Etapa 4)
 - `Graficos/` - gráficos da análise exploratória (PNG)
 - `Graficos/storytelling/` - gráficos redesenhados para a apresentação
-- `Projeto I - Final/` - documento do projeto e apresentação de data storytelling (PDF)
+- `Projeto I - Final/` - documento final do projeto e slides da apresentação, em PDF
 
 ## Como executar a análise
 
@@ -74,11 +74,45 @@ python Scripts\03_data_storytelling.py
 5. As instituições de pagamento passaram de 25,5% para cerca de 50% da
    quantidade de transações; o IHH permaneceu abaixo de 10%.
 
+## Apresentação em vídeo
+
+A gravação da apresentação final (cerca de 6 minutos e meio) está disponível
+no YouTube: **https://youtu.be/OXhWA5neavk**
+
+| Tempo | Parte | Apresenta |
+|---|---|---|
+| 0:00 | Abertura e visão geral | Icaro |
+| 1:57 | Dados, pipeline e primeiros resultados | Erika |
+| 4:07 | Resultados, síntese e conclusão | Catherine |
+| 6:07 | Encerramento | Icaro |
+
+Os slides usados na gravação estão em
+`Projeto I - Final/Apresentacao_Final_Etapa4.pdf`.
+
+## Etapa 4 - Proposta de pipeline de dados
+
+O fluxo do projeto está organizado em cinco etapas, descritas na seção 8 do
+documento final:
+
+1. **Coleta** - valores oficiais do Relatório de Gestão do Pix (BCB).
+2. **Preparação** - `01_preparacao_dados.py`: grava os 18 CSV, monta a base
+   anual e executa a checagem de consistência.
+3. **Análise** - `02_analise_exploratoria.py`: indicadores e gráficos.
+4. **Comunicação** - `03_data_storytelling.py`: gráficos da apresentação e
+   relatório com os números citados.
+5. **Publicação** - Git e GitHub: documento, scripts e vídeo.
+
+Evolução proposta: substituir a transcrição manual pela leitura automática da
+API OData de dados abertos do Pix
+(https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/odata/),
+mantendo as etapas seguintes inalteradas.
+
 ## Etapa 3 - Data storytelling
 
 Os achados da análise exploratória foram reorganizados em uma apresentação
-com narrativa própria, disponível em
-`Projeto I - Final/Apresentacao_Data_Storytelling.pdf`.
+com narrativa própria. Os slides fazem parte do documento final, na seção 7
+de `Projeto I - Final/Projeto_Aplicado_I_PIX.pdf` (seção 7.5, Figuras 13 a 23),
+junto com o planejamento da comunicação e o roteiro da apresentação.
 
 - **Ideia central:** em cinco anos, o Pix deixou de ser uma ferramenta de
   transferência entre pessoas e se tornou a infraestrutura de pagamentos do
@@ -99,6 +133,8 @@ Fontes dos dados (todas as séries do projeto):
   BCB, 2026. https://www.bcb.gov.br/estabilidadefinanceira/pix
 - BANCO CENTRAL DO BRASIL. Pix em números: estatísticas.
   https://www.bcb.gov.br/estabilidadefinanceira/pix-em-numeros-estatisticas
+- BANCO CENTRAL DO BRASIL. Pix: dados abertos - API OData.
+  https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/odata/
 - BANCO CENTRAL DO BRASIL. Dados abertos: conjunto de dados do Pix.
   https://dadosabertos.bcb.gov.br/dataset/pix
 

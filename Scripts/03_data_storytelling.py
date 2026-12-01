@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Projeto Aplicado I - Sistema Financeiro de Pagamentos: Pix
-Data storytelling (Etapa 3).
+Data storytelling (Etapa 3) e diagrama do pipeline (Etapa 4).
 
 Reaproveita os conjuntos de Dados/brutos e redesenha os principais achados
 da analise exploratoria no formato de apresentacao: um grafico por mensagem,
@@ -35,7 +35,10 @@ ACENTOS = {
     "Exploratoria": "Exploratória", "exploratoria": "exploratória",
     "apresentacao": "apresentação", "Apresentacao": "Apresentação",
     "Ate": "Até", "Usuarios": "Usuários", "usuarios": "usuários",
-    "versao": "versão", "transacao": "transação", "mes": "mês",
+    "versao": "versão", "Preparacao": "Preparação", "Analise": "Análise",
+    "Comunicacao": "Comunicação", "Publicacao": "Publicação", "Relatorio": "Relatório",
+    "Gestao": "Gestão", "graficos": "gráficos", "video": "vídeo", "numeros": "números",
+    "Evolucao": "Evolução", "automatica": "automática", "transcricao": "transcrição", "transacao": "transação", "mes": "mês",
 }
 _PADRAO = re.compile(r"\b(" + "|".join(map(re.escape, ACENTOS)) + r")\b")
 
@@ -438,6 +441,48 @@ def novos_produtos():
     salvar_fig(fig, "s07_pix_automatico.png")
 
 
+def diagrama_pipeline():
+    """Desenha as cinco etapas do pipeline de dados (Etapa 4)."""
+    from matplotlib.patches import FancyBboxPatch
+    etapas = [
+        ("1. Coleta", "Relatorio de Gestao\ndo Pix (BCB)", "valores oficiais"),
+        ("2. Preparacao", "Script 01", "18 CSV, base anual\ne checagem"),
+        ("3. Analise", "Script 02", "indicadores e\n11 graficos"),
+        ("4. Comunicacao", "Script 03", "graficos e numeros\nda apresentacao"),
+        ("5. Publicacao", "Git e GitHub", "documento, scripts\ne video"),
+    ]
+    fig, ax = plt.subplots(figsize=(13, 3.6))
+    ax.set_xlim(0, 13)
+    ax.set_ylim(0, 3.6)
+    ax.axis("off")
+    larg, gap = 2.2, 0.45
+    for i, (titulo, ferramenta, saida) in enumerate(etapas):
+        x = 0.1 + i * (larg + gap)
+        cor = CONTEXTO if i == 0 else DESTAQUE
+        ax.add_patch(FancyBboxPatch((x, 1.25), larg, 1.9, boxstyle="round,pad=0.02,rounding_size=0.12",
+                                    facecolor="white", edgecolor=cor, linewidth=2))
+        ax.add_patch(FancyBboxPatch((x, 2.55), larg, 0.6, boxstyle="round,pad=0.02,rounding_size=0.12",
+                                    facecolor=cor, edgecolor=cor, linewidth=2))
+        ax.text(x + larg / 2, 2.85, titulo, ha="center", va="center", fontsize=12,
+                fontweight="bold", color="white")
+        ax.text(x + larg / 2, 2.15, ferramenta, ha="center", va="center", fontsize=11,
+                color=TEXTO, fontweight="bold")
+        ax.text(x + larg / 2, 1.6, saida, ha="center", va="center", fontsize=10,
+                color=TEXTO_SUAVE)
+        if i < len(etapas) - 1:
+            ax.annotate("", xy=(x + larg + gap - 0.05, 2.2), xytext=(x + larg + 0.05, 2.2),
+                        arrowprops=dict(arrowstyle="-|>", color=DESTAQUE, lw=2))
+    x_ini = 0.1 + larg / 2
+    x_fim = 0.1 + 4 * (larg + gap) + larg / 2
+    ax.plot([x_fim, x_fim, x_ini], [1.2, 0.75, 0.75], color=CONTEXTO, lw=1.5, ls="--")
+    ax.annotate("", xy=(x_ini, 1.22), xytext=(x_ini, 0.75),
+                arrowprops=dict(arrowstyle="-|>", color=CONTEXTO, lw=1.5, ls="--"))
+    ax.text(6.5, 0.3, "Evolucao proposta: leitura automatica da API de dados abertos do Pix, "
+            "substituindo a transcricao manual da etapa 1",
+            ha="center", va="center", fontsize=10, color=TEXTO_SUAVE, style="italic")
+    salvar_fig(fig, "s08_pipeline.png")
+
+
 def main():
     log("RELATORIO DE APOIO AO DATA STORYTELLING - ETAPA 3")
     log("Numeros usados nos titulos e destaques da apresentacao.")
@@ -451,6 +496,7 @@ def main():
     inclusao()
     concorrencia()
     novos_produtos()
+    diagrama_pipeline()
     destino = DIR_PROC / "relatorio_storytelling.txt"
     destino.write_text("\n".join(_relatorio) + "\n", encoding="utf-8")
     print(f"  relatorio: {destino.relative_to(RAIZ)}")
