@@ -87,7 +87,8 @@ no YouTube: **https://youtu.be/OXhWA5neavk**
 | 6:07 | Encerramento | Icaro |
 
 Os slides usados na gravação estão em
-`Projeto I - Final/Apresentacao_Final_Etapa4.pdf`.
+`Projeto I - Final/Apresentacao_Final_Etapa4.pdf`, e uma cópia do vídeo em
+`Projeto I - Final/Apresentacao_Projeto_Aplicado_Pix.mp4`.
 
 ## Etapa 4 - Proposta de pipeline de dados
 
